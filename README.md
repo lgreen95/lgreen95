@@ -1,4 +1,4 @@
-# 👋 Hi, I'm tinytotos
+# 👋 Hi, I'm Luke Green
 
 ## 🚀 Trading Developer & AI Bot Creator
 
@@ -51,8 +51,10 @@ An advanced AI-powered trading platform that generates precise entry and exit si
 
 ## 📧 Get In Touch
 
-- 📧 **Email**: [tinytotos99@gmail.com](mailto:tinytotos99@gmail.com)
-- 💬 **Discord**: `tinytotos99`
+- 📧 **Email**: [lukegreen1004@gmail.com](mailto:lukegreen1004@gmail.com)
+- 💬 **Discord**: `lgreen95`
+- 💬 **Telegram**: `lgreen95`
+- 💬 **WhatsApp**: `+1 (206) 483-8911`
 
 ---
 
